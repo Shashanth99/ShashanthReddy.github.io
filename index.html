@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Shashanth Reddy Jakka — computer science portfolio at Rowan University.">
+  <meta name="color-scheme" content="dark">
+  <title>Shashanth Reddy Jakka | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="header">
+    <div class="wrap nav">
+      <a class="wordmark" href="#home" aria-label="Shashanth Reddy Jakka home">SRJ<span>.</span></a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="navlinks">Menu</button>
+      <nav id="navlinks" aria-label="Main navigation">
+        <a href="#work">Selected work</a><a href="#experience">Experience</a><a href="#interests">Interests</a><a href="#skills">Skills</a>
+        <a class="contact-link" href="#contact">Contact <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    <!-- Draft-only notice: removed automatically after all data-student prompts have been replaced and attributes removed. -->
+    <aside class="draft" id="draft" role="note">
+      <strong>Private draft — not ready to publish.</strong> Replace each highlighted prompt with your own writing. Verify all labels, skills, contact links and project details before submission.
+    </aside>
+    <section id="home" class="hero">
+      <div>
+        <p class="eyebrow"><span class="dot"></span> Computer Science · Rowan University</p>
+        <h1>Shashanth<br>Reddy Jakka<span>.</span></h1>
+        <p class="intro body-copy">I'm a Computer Science student at Rowan University, graduating in May 2027. I enjoy building software that sits close to real systems, from networked applications to low-level code to the technology that keeps a hospital running. After a rotational IT internship at AtlantiCare, I'm looking for a software development role where I can write reliable code and support the people who depend on it, ideally in healthcare or enterprise technology.</p>
+        <div class="hero-actions"><a class="primary" href="#work">Explore my work <span aria-hidden="true">↓</span></a><a class="secondary" href="#contact">Get in touch <span aria-hidden="true">↗</span></a></div>
+      </div>
+      <aside class="profile-panel" aria-label="Background overview">
+        <div class="monogram" aria-hidden="true">SRJ<span>.</span></div>
+        <dl>
+          <div><dt>Education</dt><dd>Rowan University<br><small>B.S. Computer Science</small></dd></div>
+          <div><dt>Experience</dt><dd>AtlantiCare<br><small>IT Summer Internship</small></dd></div>
+          <div><dt>Focus areas</dt><dd>Software · Systems · Healthcare IT</dd></div>
+        </dl>
+      </aside>
+    </section>
+
+    <section id="work" class="section">
+      <div class="section-heading"><div><p class="eyebrow">Projects</p><h2>Selected work<span>.</span></h2></div><p class="muted">Academic and team projects</p></div>
+      <div class="project-grid">
+        <article class="project featured">
+          <div class="project-top"><span class="category">Connected applications</span><span class="meta">ASRC Federal-sponsored</span></div>
+          <h3>Navy Chat Application</h3>
+          <div class="tags"><span>Java</span><span>Apache Kafka</span><span>Docker</span><span>AWS EC2</span></div>
+          <div class="system-strip" aria-label="Project components"><span>Java client/server</span><span class="connector" aria-hidden="true">↔</span><span>Kafka broker</span><span class="connector" aria-hidden="true">·</span><span>Hosted on AWS EC2</span></div>
+          <p class="body-copy">Our team (Team 3 Ravens) is building a multi-user chat application in Java. The client is a Swing interface that talks to a socket server over TCP, and the main challenge has been keeping the UI, controller and server logic cleanly separated while messages flow between users. My work has focused on the client side, including the chat window and its controller. On the infrastructure side, the Kafka broker is deployed on AWS EC2. Deploying the full application is a separate step that is still in progress, along with Kafka-based messaging in the app, group chats and chat history storage.</p>
+        </article>
+        <article class="project">
+          <div class="project-top"><span class="category">Database systems</span><span class="meta">Course project</span></div>
+          <h3>CareFlow Hospital Management System</h3>
+          <div class="tags"><span>SQL</span><span>ER/EER</span><span>Relational mapping</span></div>
+          <div class="system-strip" aria-label="Design phases"><span>Requirements</span><span class="connector" aria-hidden="true">→</span><span>ER/EER</span><span class="connector" aria-hidden="true">→</span><span>Relations</span></div>
+          <p class="body-copy">For this course project I designed a database for hospital operations, moving from written requirements to an ER/EER model and then to relational tables. One key decision was handling nurse assignments: because many nurses can be assigned to many admissions, the relationship needed its own junction table connecting nurses and admissions rather than a single foreign key. The hardest part was translating real-world business rules into constraints the schema could enforce.</p>
+        </article>
+        <article class="project">
+          <div class="project-top"><span class="category">Systems programming</span><span class="meta">Course project</span></div>
+          <h3>Custom Operating System</h3>
+          <div class="tags"><span>C</span><span>Assembly</span><span>NASM</span><span>QEMU</span></div>
+          <div class="system-strip" aria-label="Operating system components"><span>Bootloader</span><span class="connector" aria-hidden="true">→</span><span>Kernel</span><span class="connector" aria-hidden="true">→</span><span>Console / input</span></div>
+          <p class="body-copy">This project builds a small operating system from the ground up: a bootloader written in NASM assembly that hands off to a kernel written in C, with a VGA text console and keyboard input. Working at this level meant there was no standard library to lean on, so I tested each milestone in QEMU and used it to see exactly what the hardware was doing at each step. It gave me a much clearer picture of what happens before an application ever runs.</p>
+        </article>
+        <article class="project">
+          <div class="project-top"><span class="category">Software engineering</span><span class="meta">Team project</span></div>
+          <h3>Modular Data Visualization Dashboard</h3>
+          <div class="tags"><span>C++</span><span>Qt</span><span>CSV / JSON</span><span>Plugins</span></div>
+          <div class="system-strip" aria-label="Dashboard design concepts"><span>Data input</span><span class="connector" aria-hidden="true">→</span><span>Model / view</span><span class="connector" aria-hidden="true">→</span><span>Chart plugins</span></div>
+          <p class="body-copy">This is a team project to build a C++/Qt desktop dashboard for Linux that loads chart types such as line charts, heatmaps, histograms and gauges as plugins at runtime. The core design challenge is keeping data loading separate from visualization, so a new chart can be added without changing the rest of the application. We work in sprints on a Trello board, and my contribution so far has been research for the team, including how to use an AWS server. The project is still in progress.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="experience" class="section">
+      <div class="section-heading"><div><p class="eyebrow">Professional experience</p><h2>AtlantiCare<span>.</span></h2></div><p class="muted">Information Technology · Summer internship</p></div>
+      <div class="experience">
+        <div class="experience-text">
+          <h3>Rotational IT internship</h3>
+          <p class="body-copy">My internship moved me through four parts of hospital IT: Help Desk, ServiceNow administration, on-site technician work, and developer support. Each one showed the same lesson from a different angle: when a clinician is waiting on a working system, a quick, clear fix matters as much as the technical one. Seeing a problem as a ticket, as a configuration, as a device and as code gave me a fuller view of how reliable systems are supported.</p>
+          <div class="highlight">
+            <p class="eyebrow">Technical contribution</p>
+            <h3>Server room monitoring</h3>
+            <p class="body-copy">I proposed replacing manual server room checks with automated environmental monitoring using Shelly IoT sensors for temperature, humidity and water detection. My contribution was the design: sensors publish readings over MQTT into a monitoring platform where they can trigger alerts, which means problems are caught by the system rather than by someone happening to notice. I wrote this up as a proposal for my colleagues, with open decisions left for management.</p>
+          </div>
+        </div>
+        <div class="rotations">
+          <div><span class="rotation-dot"></span><div><h3>IT Help Desk</h3><p>Remote support · Ticket triage</p></div></div>
+          <div><span class="rotation-dot"></span><div><h3>ServiceNow Administration</h3><p>Configuration · Access management</p></div></div>
+          <div><span class="rotation-dot"></span><div><h3>Hospital IT Technician</h3><p>On-site support · Device provisioning</p></div></div>
+          <div><span class="rotation-dot"></span><div><h3>Developer Support & Automation</h3><p>Application recovery · IoT monitoring</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="interests" class="section">
+      <div class="section-heading"><div><p class="eyebrow">Beyond coursework</p><h2>What I keep exploring<span>.</span></h2></div></div>
+      <div class="interest-card">
+        <div class="interest-label"><span class="category">Independent curiosity</span><h3>IoT & hands-on tinkering</h3></div>
+        <p class="body-copy">One technical question I pursued on my own was how sensor data actually travels from a device to a dashboard. I set up an MQTT pipeline with a Mosquitto broker, configured the Zabbix Agent2 MQTT plugin, and wrote a small Python bridge using paho-mqtt to move readings between them. I also researched how the Shelly Cloud API compares with talking to devices directly. Getting messages through each stage taught me to debug one link in a chain at a time.</p>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <div class="section-heading"><div><p class="eyebrow">Technical background</p><h2>Skills & tools<span>.</span></h2></div></div>
+      <div class="skills-grid">
+        <div><h3>Programming</h3><p>Java · C · C++ · Python · SQL · JavaScript</p></div>
+        <div><h3>Software & data</h3><p>Apache Kafka · Qt · ER/EER modeling · Relational databases</p></div>
+        <div><h3>Infrastructure</h3><p>AWS EC2 · Docker · Linux · Git · Maven · SSH · QEMU</p></div>
+        <div><h3>Enterprise IT</h3><p>ServiceNow · IT troubleshooting · Access management · Shelly IoT</p></div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <div><p class="eyebrow">Contact</p><h2>Let's connect<span>.</span></h2><p>Shashanth Reddy Jakka · Rowan University</p></div>
+      <div class="contact-options">
+        <!-- Verify that you want this academic email and LinkedIn address public. -->
+        <a class="primary" href="mailto:jakkas33@students.rowan.edu">Email me <span aria-hidden="true">↗</span></a>
+        <a class="secondary" href="https://www.linkedin.com/in/shashanth-jakka/">LinkedIn <span aria-hidden="true">↗</span></a>
+        <!-- Add a real, public GitHub profile and optional resume link after checking them. -->
+      </div>
+    </section>
+  </main>
+  <footer class="wrap footer"><span>© <span id="year">2026</span> Shashanth Reddy Jakka</span><a href="#home">Back to top ↑</a></footer>
+</body>
+</html>
